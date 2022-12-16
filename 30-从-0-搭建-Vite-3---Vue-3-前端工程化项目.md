@@ -2,21 +2,10 @@
 
 [mp.weixin.qq.com](https://mp.weixin.qq.com/s/ZEX39tnkKrArUJ3RTsTOtw)威廉王子 前端Q
 
-![](https://image.cubox.pro/article/2021100402015467252/46528.jpg)
 
 **前端Q**
 
-我是winty，专注分享前端知识和各类前端资源，乐于分享各种有趣的事，关注我，一起做个有趣的人～
 
-118篇原创内容
-
-公众号
-
-，
-
-点击上方前端Q，关注公众号-
-
-回复加群，加入前端Q技术交流群
 
 ## 前言
 
@@ -37,43 +26,43 @@ Vue 3 正式版已经发布有一段时间了，随着 Vite 脚手架注定成�
 
 ## 技术栈
 
-*   ⚡️ Vite 3\[2\] - 构建工具（就是快！）
+*   ⚡️ [Vite 3](https://cn.vitejs.dev) - 构建工具（就是快！）
     
-*   🖖 Vue 3\[3\] - 渐进式 JavaScript 框架
+*   🖖 [Vue 3](https://cn.vuejs.org) - 渐进式 JavaScript 框架
     
-*   🚦 Vue Router\[4\] - 官方路由管理器
+*   🚦 [Vue Router](https://router.vuejs.org/zh) - 官方路由管理器
     
-*   📦 Pinia\[5\] - 值得你喜欢的 Vue Store
+*   📦 [Pinia](https://pinia.vuejs.org/zh) - 值得你喜欢的 Vue Store
     
-*   💻 TDesign\[6\] - TDesign 适配桌面端的组件库
+*   💻 [TDesign](https://tdesign.tencent.com/vue-next/getting-started) - TDesign 适配桌面端的组件库
     
-*   🎨 Less\[7\] - CSS 预处理器
+*   🎨 [Less](https://less.bootcss.com/) - CSS 预处理器
     
-*   🔗 Axios\[8\] - 一个基于 promise 的网络请求库，可以用于浏览器和 node.js
+*   🔗 [Axios](https://axios-http.com/zh/) - 一个基于 promise 的网络请求库，可以用于浏览器和 node.js
     
-*   🧰 Husky\[9\] + Lint-Staged\[10\] - Git Hook 工具
+*   🧰 [Husky](https://typicode.github.io/husky/#/) + [Lint-Staged](https://github.com/okonet/lint-staged) - Git Hook 工具
     
-*   🛡️ EditorConfig\[11\] + ESLint\[12\] + Prettier\[13\] + Stylelint\[14\] - 代码规范
+*   🛡️ [EditorConfig](http://editorconfig.org) + [ESLint](http://eslint.cn) + [Prettier](https://prettier.cn) + [Stylelint](https://stylelint.cn) - 代码规范
     
-*   🔨 Commitizen\[15\] + Commitlint\[16\] - 提交规范
+*   🔨 [Commitizen](https://cz-git.qbb.sh/zh) + [Commitlint](https://commitlint.js.org) - 提交规范
     
-*   💡 GitHub Actions\[17\] - 自动部署
+*   💡 [GitHub Actions](https://docs.github.com/cn/actions/learn-github-actions) - 自动部署
     
 
 ## 基础搭建
 
 ## 构建项目雏形
 
-确保你安装了最新版本的 Node.js\[18\]，然后在命令行中运行以下命令：
+确保你安装了最新版本的 Node.js，然后在命令行中运行以下命令：
 ```
-#npm6.x       
-npmcreatevite@latestvite-vue-js-template--templatevue          
-#npm7+,extradouble-dashisneeded:      
-npm createvite@latestvite-vue-js-template----templatevue    
-#yarn   
-yarn create vitevite-vue-js-template--templatevue    
-#pnpm 
-pnpmcreatevitevite-vue-js-template--templatevue
+# npm6.x       
+npm create vite@latest vite-vue-js-template --template vue          
+# npm7+,extra double-dash is needed:      
+npm create vite@latest vite-vue-js-template -- --template vue    
+# yarn   
+yarn create vite vite-vue-js-template --template vue    
+# pnpm 
+pnpm create vite vite-vue-js-template --template vue
 ```
 这一指令将会安装并执行 create-vite\[19\]，它是一个基本模板快速启动项目工具。
 
